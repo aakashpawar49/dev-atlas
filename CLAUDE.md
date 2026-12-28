@@ -10,7 +10,7 @@ Personal, interactive learning platform. Each lesson is built around one live si
 
 ## Status
 
-M0 to M3 are done. Deployed at https://dev-atlas-nine.vercel.app (Vercel, production from `main`). M4 in progress: the rate limiting lesson (draft) is written, and the app was redesigned around one live figure per lesson ([decision 0005](docs/decisions/0005-redesign-live-figure.md)): both lessons use the new format. The event loop lesson and code tracer are next.
+M0 to M3 are done. Deployed at https://aakashpawar49.github.io/dev-atlas/ (GitHub Pages, from `main`, [decision 0006](docs/decisions/0006-github-pages.md)). M4 in progress: the rate limiting lesson (draft) is written, and the app was redesigned around one live figure per lesson ([decision 0005](docs/decisions/0005-redesign-live-figure.md)): both lessons use the new format. The event loop lesson and code tracer are next.
 
 ## Layout
 
@@ -43,6 +43,7 @@ M0 to M3 are done. Deployed at https://dev-atlas-nine.vercel.app (Vercel, produc
 - `npm test`: all tests
 - `npm run lint`, `npm run typecheck`, `npm run format:check`: the CI checks
 - `npm run build`: production build into `dist/`
+- `npm run build:pages`: the GitHub Pages build, served under `/dev-atlas/`
 
 Lessons load with React's `use()`, which suspends. In component tests, render inside `await act(async () => …)` or the lesson never resumes (see `tests/player/lesson.test.tsx`).
 
