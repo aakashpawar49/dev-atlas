@@ -2,8 +2,6 @@
 
 Interactive, visual courses for learning how software really works.
 
-Live: https://dev-atlas-nine.vercel.app
-
 Each lesson is built around one live simulation. You play it, change its settings, predict what happens next, and read short steps that tell you what to watch, with the full detail one click away.
 
 ## Subjects
