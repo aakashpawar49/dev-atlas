@@ -29,7 +29,7 @@ Simulation-first lessons backed by tested models. Every simulation runs a pure, 
 
 ## Capabilities and Constraints
 
-- Static site (Vite, React, TypeScript, CSS modules), deployed on Vercel from `main` at https://dev-atlas-nine.vercel.app.
+- Static site (Vite, React, TypeScript, CSS modules), deployed on GitHub Pages from `main` at https://aakashpawar49.github.io/dev-atlas/.
 - Strict Content-Security-Policy: no `unsafe-inline`, no `unsafe-eval`; inline styles only through the CSSOM.
 - No new dependency without a decision record in docs/decisions/.
 - Widgets are built only when a lesson needs them.

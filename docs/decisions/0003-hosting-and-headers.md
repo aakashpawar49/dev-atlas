@@ -1,7 +1,7 @@
 # 0003 — Hosting on Vercel, with security headers
 
 Date: 2026-12-05
-Status: accepted
+Status: hosting superseded by [0006](0006-github-pages.md); the header policy still applies
 
 ## Context
 

@@ -43,7 +43,7 @@ npm run validate   # check lessons only
 
 ## Stack
 
-Vite, React, TypeScript, zod-validated lesson data, CSS modules, Shiki, self-hosted Source Serif 4 and JetBrains Mono, Vitest. Deployed on Vercel.
+Vite, React, TypeScript, zod-validated lesson data, CSS modules, Shiki, self-hosted Source Serif 4 and JetBrains Mono, Vitest. Deployed on GitHub Pages.
 
 ## Credits
 

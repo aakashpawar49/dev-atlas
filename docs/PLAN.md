@@ -1,6 +1,6 @@
 # Dev Atlas — Plan
 
-Status: M1, M2 and M3 done, deployed at https://dev-atlas-nine.vercel.app; M4 in progress (rate limiting drafted, app redesigned around one live figure per lesson, event loop next)
+Status: M1, M2 and M3 done, deployed at https://aakashpawar49.github.io/dev-atlas/; M4 in progress (rate limiting drafted, app redesigned around one live figure per lesson, event loop next)
 Last updated: 2026-12-03
 First subject: **Web Dev Fundamentals**
 
@@ -232,7 +232,7 @@ Security and protocol demos run against a **simulated browser and network model*
 | Progress and notes | localStorage, with JSON export and import | No backend needed; sync can come later |
 | Tests | Vitest (schema, simulators, policy engines); Playwright later | Logic is where correctness matters most |
 | CI | GitHub Actions: typecheck, lint, test, build | Catch broken lessons early |
-| Hosting | Vercel (static) | Free tier, preview deploys per branch |
+| Hosting | GitHub Pages (static, see [decision 0006](decisions/0006-github-pages.md)) | Free for public repositories, deploys from CI |
 | Code graph | graphify, post-commit hook | Keeps the knowledge graph current for AI-assisted work |
 
 ### Planned folder layout
